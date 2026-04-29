@@ -1,0 +1,1 @@
+"""Homework OCR bot package."""
